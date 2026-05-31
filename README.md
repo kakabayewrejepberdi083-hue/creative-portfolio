@@ -4,7 +4,7 @@ Modern creative agency and portfolio website built with HTML and CSS.
 
 ## Live Demo
 
-https://yourusername.github.io/wolvesart-portfolio/
+[Open Live Site](https://kakabayewrejepberdi083-hue.github.io/creative-portfolio/)
 
 ## Features
 
@@ -34,7 +34,7 @@ wolvesart-portfolio/
 Clone the repository:
 
 ```bash id="g10o7u"
-git clone https://github.com/yourusername/wolvesart-portfolio.git
+git clone https://github.com/kakabayewrejepberdi083-hue/creative-portfolio.git
 ```
 
 Open `index.html` in your browser.
@@ -54,7 +54,7 @@ To enable GitHub Pages:
 Your site will be available at:
 
 ```text id="n9xth9"
-https://yourusername.github.io/wolvesart-portfolio/
+https://kakabayewrejepberdi083-hue.github.io/wolvesart-portfolio/
 ```
 
 ## Author
